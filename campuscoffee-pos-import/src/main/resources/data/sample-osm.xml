@@ -1,0 +1,9 @@
+<osm>
+  <node id="5589879349" lat="48.123456" lon="11.123456">
+    <tag k="amenity" v="cafe"/>
+    <tag k="name" v="Rada Coffee und Rösterei"/>
+    <tag k="address" v="Altstadt, Beispielstraße 1"/>
+    <tag k="website" v="http://www.radacoffee.de"/>
+    <tag k="phone" v="+49 123 4567890"/>
+  </node>
+</osm>
